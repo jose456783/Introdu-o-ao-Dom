@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>Exemplo getElementById</title>
+</head>
+<body>
+<h1 id="titulo">Título principal</h1>
+<h2 class="subtitulo">Esse é o subtítulo</h2>
+<script>
+// Seleciona o subtítulo pela classe
+let subtitulo = document.querySelector(".subtitulo");
+// Mostra o texto no console
+console.log(subtitulo.innerText);
+// Altera o texto
+subtitulo.innerText = "Subtítulo alterado via JavaScript!";
+</script>
+</body>
+</html>
